@@ -38,3 +38,6 @@ Thumbs.db
 # Editor settings
 .vscode/
 .idea/
+
+# Docs
+README.md
